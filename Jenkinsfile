@@ -36,7 +36,7 @@ pipeline {
         buildDiscarder(logRotator(numToKeepStr: "5"))
 
         // Si el build dura más de 10 minutos, fállalo automáticamente
-        timeout(time: 10, unit: "MINUTES")
+        timeout(time: 30, unit: "MINUTES")
 
         // Agrega marcas de tiempo a cada línea de log
         timestamps()
